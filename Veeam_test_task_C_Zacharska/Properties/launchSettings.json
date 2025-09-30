@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Veeam_test_task_C_Zacharska": {
+      "commandName": "Project",
+      "commandLineArgs": "C:\\Users\\Alek\\Documents\\MargoProjects\\SourceDir C:\\Users\\Alek\\Documents\\MargoProjects\\ReplicaDir log.txt 10"
+    }
+  }
+}
